@@ -1,0 +1,44 @@
+21:53:51  [main] 	Initializing Control Panel
+21:53:51  [main] 	Windows Version:  Home  64-bit
+21:53:51  [main] 	XAMPP Version: 8.2.12
+21:53:51  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+21:53:51  [main] 	You are not running with administrator rights! This will work for
+21:53:51  [main] 	most application stuff but whenever you do something with services
+21:53:51  [main] 	there will be a security dialogue or things will break! So think 
+21:53:51  [main] 	about running this application with administrator rights!
+21:53:51  [main] 	XAMPP Installation Directory: "d:\xampp\"
+21:53:51  [main] 	Checking for prerequisites
+21:53:55  [main] 	All prerequisites found
+21:53:55  [main] 	Initializing Modules
+21:53:56  [main] 	Starting Check-Timer
+21:53:56  [main] 	Control Panel Ready
+01:59:05  [main] 	Deinitializing Modules
+01:59:05  [main] 	Deinitializing Control Panel
+
+11:35:58  [main] 	Initializing Control Panel
+11:35:58  [main] 	Windows Version:  Home  64-bit
+11:35:58  [main] 	XAMPP Version: 8.2.12
+11:35:58  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+11:35:58  [main] 	You are not running with administrator rights! This will work for
+11:35:58  [main] 	most application stuff but whenever you do something with services
+11:35:58  [main] 	there will be a security dialogue or things will break! So think 
+11:35:58  [main] 	about running this application with administrator rights!
+11:35:58  [main] 	XAMPP Installation Directory: "d:\xampp\"
+11:35:58  [main] 	Checking for prerequisites
+11:35:59  [main] 	All prerequisites found
+11:35:59  [main] 	Initializing Modules
+11:35:59  [main] 	Starting Check-Timer
+11:35:59  [main] 	Control Panel Ready
+11:38:18  [Apache] 	Status change detected: running
+11:38:21  [mysql] 	Status change detected: running
+11:38:29  [Apache] 	Status change detected: stopped
+11:38:29  [Apache] 	Error: Apache shutdown unexpectedly.
+11:38:29  [Apache] 	This may be due to a blocked port, missing dependencies, 
+11:38:29  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+11:38:29  [Apache] 	Press the Logs button to view error logs and check
+11:38:29  [Apache] 	the Windows Event Viewer for more clues
+11:38:29  [Apache] 	If you need more help, copy and post this
+11:38:29  [Apache] 	entire log window on the forums
+17:39:45  [main] 	Deinitializing Modules
+17:39:45  [main] 	Deinitializing Control Panel
+
